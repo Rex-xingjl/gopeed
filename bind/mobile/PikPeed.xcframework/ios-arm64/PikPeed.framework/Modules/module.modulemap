@@ -1,0 +1,8 @@
+framework module "PikPeed" {
+	header "ref.h"
+    header "Pikpeed.objc.h"
+    header "Universe.objc.h"
+    header "PikPeed.h"
+
+    export *
+}
